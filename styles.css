@@ -1,3 +1,7 @@
+* {
+    box-sizing: content-box;
+}
+
 h2.right {
     text-align: right;
 }
@@ -15,13 +19,17 @@ body {
 
 /* Grid container for cards */
 .card-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr); /* 2 columns */
-    gap: 20px;                             /* space between cards */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;     
+    width: 100%;  
+    justify-content: center;          
 }
 
 /* Card styling */
 .card {
+    width: 42%;
+    height: 100px;
     background-color: white;
     padding: 30px;
     border-radius: 15px;
@@ -38,6 +46,8 @@ body {
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+    height: 500px;
+    transition: transform 0.2s ease;
 }
 
 
@@ -45,7 +55,7 @@ body {
 
 /* Header section */
 .header {
-    background: url('hollow knight 3.avif') center/cover no-repeat;
+    background: url('hollowknight3.avif') center/cover no-repeat;
     background-blend-mode: overlay;
     
     color: white;
